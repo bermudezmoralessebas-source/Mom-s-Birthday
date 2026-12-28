@@ -21,11 +21,11 @@ se conviertan en grandes recuerdos.
 Gracias por cada sonrisa,
 cada conversación y cada instante compartido.
 
-Espero que esta pequeña sorpresa
-te recuerde lo mucho que significas.`,
+Espero que este pequeño detalle sea de tu agrado 
+y, recuerdes que eres muy importante en mi vida.`,
 
     // Firma
-    signature: "Con mucho cariño ❤️"
+    signature: "Te amo madre ❤️"
 
 };
 
