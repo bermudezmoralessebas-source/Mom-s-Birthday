@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Una pequeña sorpresa</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- PANTALLA DEL CORAZÓN -->
+    <main id="heartScreen" class="heart-screen">
+
+        <div class="heart-content">
+
+            <h1>Una pequeña sorpresa para ti</h1>
+
+            <p class="instruction">
+                Pulsa el corazón para descubrir algo especial.
+            </p>
+
+            <button
+                id="heartButton"
+                class="heart-button"
+                aria-label="Llenar el corazón"
+            >
+                <svg viewBox="0 0 100 90" class="heart-svg">
+                    <path
+                        class="heart-base"
+                        d="M50 85 C42 77 5 51 5 27
+                        C5 1 37 -4 50 20
+                        C63 -4 95 1 95 27
+                        C95 51 58 77 50 85 Z"
+                    />
+
+                    <path
+                        class="heart-fill"
+                        id="heartFill"
+                        d="M50 85 C42 77 5 51 5 27
+                        C5 1 37 -4 50 20
+                        C63 -4 95 1 95 27
+                        C95 51 58 77 50 85 Z"
+                    />
+                </svg>
+            </button>
+
+            <p id="counter">0 / 12</p>
+
+            <div class="progress-container">
+                <div id="progressBar" class="progress-bar"></div>
+            </div>
+
+            <p class="small-text">
+                Cada pulsación te acerca a la sorpresa.
+            </p>
+
+        </div>
+
+    </main>
+
+
+    <!-- PANTALLA FINAL -->
+   <section id="finalScreen" class="final-screen">
+    
+    <!-- Fondo difuminado -->
+
+    <div class="photo-background"></div>
+
+    <img
+        src="img/fondo.jpg"
+        alt="Nuestra fotografía"
+        class="final-photo"
+    >
+
+    <div class="message-container">
+
+            <h1 id="messageTitle"></h1>
+
+            <p id="personalMessage"></p>
+
+            <p class="signature" id="messageSignature"></p>
+
+            <audio id="backgroundMusic" controls loop>
+                <source src="audio/cancion.mp3" type="audio/mpeg">
+                Tu navegador no admite la reproducción de audio.
+            </audio>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
